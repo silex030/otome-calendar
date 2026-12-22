@@ -1,0 +1,108 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Otome Release Calendar//ZH-CN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:乙女游戏 · 中文化
+X-WR-TIMEZONE:Asia/Shanghai
+BEGIN:VEVENT
+UID:bc972ab812254606876e2909@otome-release-calendar
+DTSTAMP:20261222T021700Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
+SUMMARY:【中文版｜Switch・繁中】茉莉花之炯 天命華燭傳
+DESCRIPTION:类型：中文版\n平台/版本：Switch・繁中\n截至2026
+ -12-22公布的预计发售日期，可能调整。\n来源：https://www.
+ sina.cn/news/detail/5372394286089464.html
+URL:https://www.sina.cn/news/detail/5372394286089464.html
+CATEGORIES:中文版
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:d9832613a107a7628f9e5681@otome-release-calendar
+DTSTAMP:20261222T021700Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
+SUMMARY:【中文版｜Switch・繁中】魔法奇遇～有苦衷的少女
+ 為贏取未來前往異國魔法學校留學～
+DESCRIPTION:类型：中文版\n平台/版本：Switch・繁中\n截至2026
+ -12-22公布的预计发售日期，可能调整。\n来源：https://www.
+ sina.cn/news/detail/5372394286089464.html
+URL:https://www.sina.cn/news/detail/5372394286089464.html
+CATEGORIES:中文版
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:a7f8603b507645755438b081@otome-release-calendar
+DTSTAMP:20261222T021700Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:【中文版｜Switch・繁中】奧林匹亞的晚宴 Catharsis
+DESCRIPTION:类型：中文版\n平台/版本：Switch・繁中\n截至2026
+ -12-22公布的预计发售日期，可能调整。\n来源：https://asia
+ .gamesource-ent.com/zh-Hant-HK/news/detail/1318
+URL:https://asia.gamesource-ent.com/zh-Hant-HK/news/detail/1318
+CATEGORIES:中文版
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:eb57e765d0cf09fa7914190a@otome-release-calendar
+DTSTAMP:20261222T021700Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:【中文版｜Switch・繁中】薄櫻鬼 真改 萬葉之抄
+DESCRIPTION:类型：中文版\n平台/版本：Switch・繁中\n截至2026
+ -12-22公布的预计发售日期，可能调整。\n来源：https://www.
+ sina.cn/news/detail/5372394286089464.html
+URL:https://www.sina.cn/news/detail/5372394286089464.html
+CATEGORIES:中文版
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:a0d4d80383437a9a8e08950d@otome-release-calendar
+DTSTAMP:20261222T021700Z
+DTSTART;VALUE=DATE:20270318
+DTEND;VALUE=DATE:20270319
+SUMMARY:【中文版｜Switch・繁中】幻想旋轉木馬
+DESCRIPTION:类型：中文版\n平台/版本：Switch・繁中\n截至2026
+ -12-22公布的预计发售日期，可能调整。\n来源：https://sina
+ .cn/news/detail/5366573956859723.html
+URL:https://sina.cn/news/detail/5366573956859723.html
+CATEGORIES:中文版
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:204e2b9afbd193065ae9abe9@otome-release-calendar
+DTSTAMP:20261222T021700Z
+DTSTART;VALUE=DATE:20270325
+DTEND;VALUE=DATE:20270326
+SUMMARY:【中文版｜Switch・繁中】物怪之契
+DESCRIPTION:类型：中文版\n平台/版本：Switch・繁中\n截至2026
+ -12-22公布的预计发售日期，可能调整。\n来源：https://news
+ .para-daily.com/2026/12/11/mononoke-chigiri-2027-march-sale-1211/
+URL:https://news.para-daily.com/2026/12/11/mononoke-chigiri-2027-march-sale
+ -1211/
+CATEGORIES:中文版
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:3322bdb2868ef80c015b6531@otome-release-calendar
+DTSTAMP:20261222T021700Z
+DTSTART;VALUE=DATE:20270715
+DTEND;VALUE=DATE:20270716
+SUMMARY:【中文版｜Switch・繁中】BUSTAFELLOWS season2
+DESCRIPTION:类型：中文版\n平台/版本：Switch・繁中\n截至2026
+ -12-22公布的预计发售日期，可能调整。\n来源：https://asia
+ .gamesource-ent.com/zh-Hant-HK/news/detail/1332
+URL:https://asia.gamesource-ent.com/zh-Hant-HK/news/detail/1332
+CATEGORIES:中文版
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR
