@@ -1,0 +1,51 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Otome Release Calendar//ZH-CN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:乙女游戏 · 移植
+X-WR-TIMEZONE:Asia/Shanghai
+BEGIN:VEVENT
+UID:3f24a637f3cab7d142a0c4f4@otome-release-calendar
+DTSTAMP:20261222T021700Z
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270226
+SUMMARY:【移植｜Switch・日文】Re:BIRTHDAY SONG～恋を唄う死神
+ ～another record for S
+DESCRIPTION:类型：移植\n平台/版本：Switch・日文\n截至2026-12
+ -22公布的预计发售日期，可能调整。\n来源：https://honeybe
+ e-cd.com/re_switch/index.html
+URL:https://honeybee-cd.com/re_switch/index.html
+CATEGORIES:移植
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:ef228f924c0410444ab5fd3d@otome-release-calendar
+DTSTAMP:20261222T021700Z
+DTSTART;VALUE=DATE:20270325
+DTEND;VALUE=DATE:20270326
+SUMMARY:【移植｜Switch・日文】Starry☆Sky～Winter Memories～
+DESCRIPTION:类型：移植\n平台/版本：Switch・日文\n截至2026-12
+ -22公布的预计发售日期，可能调整。\n来源：https://honeybe
+ e-cd.com/starrysky/switch_ss_winter/
+URL:https://honeybee-cd.com/starrysky/switch_ss_winter/
+CATEGORIES:移植
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:c9d1cbc607cb8604ca71c5ce@otome-release-calendar
+DTSTAMP:20261222T021700Z
+DTSTART;VALUE=DATE:20270422
+DTEND;VALUE=DATE:20270423
+SUMMARY:【移植｜Switch・日文】源狼 GENROH
+DESCRIPTION:类型：移植\n平台/版本：Switch・日文\n截至2026-12
+ -22公布的预计发售日期，可能调整。\n来源：https://www.oto
+ mate.jp/genroh/switch/
+URL:https://www.otomate.jp/genroh/switch/
+CATEGORIES:移植
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR
