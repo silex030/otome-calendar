@@ -8,13 +8,14 @@ X-WR-TIMEZONE:Asia/Shanghai
 BEGIN:VEVENT
 UID:bc972ab812254606876e2909@otome-release-calendar
 DTSTAMP:20261222T021700Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
 SUMMARY:【中文版｜Switch・繁中】茉莉花之炯 天命華燭傳
 DESCRIPTION:类型：中文版\n平台/版本：Switch・繁中\n截至2026
- -12-22公布的预计发售日期，可能调整。\n来源：https://www.
- sina.cn/news/detail/5372394286089464.html
-URL:https://www.sina.cn/news/detail/5372394286089464.html
+ -12-22公布的预计发售日期，可能调整。\n来源：https://sina
+ .cn/news/detail/5357852740291194.html
+URL:https://sina.cn/news/detail/5357852740291194.html
 CATEGORIES:中文版
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
@@ -22,14 +23,15 @@ END:VEVENT
 BEGIN:VEVENT
 UID:d9832613a107a7628f9e5681@otome-release-calendar
 DTSTAMP:20261222T021700Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
 SUMMARY:【中文版｜Switch・繁中】魔法奇遇～有苦衷的少女
  為贏取未來前往異國魔法學校留學～
 DESCRIPTION:类型：中文版\n平台/版本：Switch・繁中\n截至2026
  -12-22公布的预计发售日期，可能调整。\n来源：https://www.
- sina.cn/news/detail/5372394286089464.html
-URL:https://www.sina.cn/news/detail/5372394286089464.html
+ nintendo.com/tw/software/switch?sftab=all
+URL:https://www.nintendo.com/tw/software/switch?sftab=all
 CATEGORIES:中文版
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
@@ -51,13 +53,14 @@ END:VEVENT
 BEGIN:VEVENT
 UID:eb57e765d0cf09fa7914190a@otome-release-calendar
 DTSTAMP:20261222T021700Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
 SUMMARY:【中文版｜Switch・繁中】薄櫻鬼 真改 萬葉之抄
 DESCRIPTION:类型：中文版\n平台/版本：Switch・繁中\n截至2026
- -12-22公布的预计发售日期，可能调整。\n来源：https://www.
- sina.cn/news/detail/5372394286089464.html
-URL:https://www.sina.cn/news/detail/5372394286089464.html
+ -12-22公布的预计发售日期，可能调整。\n来源：https://weib
+ o.com/1821444155/RtU6RyGef
+URL:https://weibo.com/1821444155/RtU6RyGef
 CATEGORIES:中文版
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
@@ -87,6 +90,22 @@ DESCRIPTION:类型：中文版\n平台/版本：Switch・繁中\n截至2026
  .para-daily.com/2026/12/11/mononoke-chigiri-2027-march-sale-1211/
 URL:https://news.para-daily.com/2026/12/11/mononoke-chigiri-2027-march-sale
  -1211/
+CATEGORIES:中文版
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:dynamic-chord-kyohso-zh-hant-switch@otome-release-calendar
+DTSTAMP:20261222T021700Z
+DTSTART;VALUE=DATE:20270520
+DTEND;VALUE=DATE:20270521
+SUMMARY:【中文版｜Switch・繁中】DYNAMIC CHORD 動態和弦 feat.KY
+ OHSO Remaster edition
+DESCRIPTION:原作：honeybee black\n开发：dramatic create（HuneX）\n
+ 发行：JOYOLAND\n繁体中文版预计2027年5月20日发售。\n官方
+ 公告：https://dramaticcreate.com/l/zh-tw/index.html\n发行商公告：
+ https://www.sina.cn/news/detail/5375241066119965.html
+URL:https://dramaticcreate.com/l/zh-tw/index.html
 CATEGORIES:中文版
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
