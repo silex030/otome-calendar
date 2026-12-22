@@ -8,13 +8,14 @@ X-WR-TIMEZONE:Asia/Shanghai
 BEGIN:VEVENT
 UID:bc972ab812254606876e2909@otome-release-calendar
 DTSTAMP:20261222T021700Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
 SUMMARY:【中文版｜Switch・繁中】茉莉花之炯 天命華燭傳
 DESCRIPTION:类型：中文版\n平台/版本：Switch・繁中\n截至2026
- -12-22公布的预计发售日期，可能调整。\n来源：https://www.
- sina.cn/news/detail/5372394286089464.html
-URL:https://www.sina.cn/news/detail/5372394286089464.html
+ -12-22公布的预计发售日期，可能调整。\n来源：https://sina
+ .cn/news/detail/5357852740291194.html
+URL:https://sina.cn/news/detail/5357852740291194.html
 CATEGORIES:中文版
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
@@ -22,14 +23,15 @@ END:VEVENT
 BEGIN:VEVENT
 UID:d9832613a107a7628f9e5681@otome-release-calendar
 DTSTAMP:20261222T021700Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
 SUMMARY:【中文版｜Switch・繁中】魔法奇遇～有苦衷的少女
  為贏取未來前往異國魔法學校留學～
 DESCRIPTION:类型：中文版\n平台/版本：Switch・繁中\n截至2026
  -12-22公布的预计发售日期，可能调整。\n来源：https://www.
- sina.cn/news/detail/5372394286089464.html
-URL:https://www.sina.cn/news/detail/5372394286089464.html
+ nintendo.com/tw/software/switch?sftab=all
+URL:https://www.nintendo.com/tw/software/switch?sftab=all
 CATEGORIES:中文版
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
@@ -37,13 +39,14 @@ END:VEVENT
 BEGIN:VEVENT
 UID:00a205f54f3b37b8f2601e17@otome-release-calendar
 DTSTAMP:20261222T021700Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:【新作｜Steam】Cyber Paranoia
-DESCRIPTION:类型：新作\n平台/版本：Steam\n截至2026-12-22公布
- 的预计发售日期，可能调整。\n来源：https://www.gamespress.c
- om/Cyber-Paranoia-the-Dark-Otome-Exploring-Human-Robot-Relationships-Come\
- n日期以原公告为准，Steam因时区可能显示前一天。
+DESCRIPTION:开发者确认2027-01-08 11:00（UTC+8）/12:00（JST）；Ste
+ am美国日期为1月7日。\n来源：https://www.gamespress.com/Cyber-Pa
+ ranoia-the-Dark-Otome-Exploring-Human-Robot-Relationships-Come\n商店：h
+ ttps://store.steampowered.com/app/3126170
 URL:https://www.gamespress.com/Cyber-Paranoia-the-Dark-Otome-Exploring-Huma
  n-Robot-Relationships-Come
 CATEGORIES:新作
@@ -53,15 +56,16 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2a2385a0e1cc2589fa0db0be@otome-release-calendar
 DTSTAMP:20261222T021700Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:【新作｜Steam】Fyrardien
-DESCRIPTION:类型：新作\n平台/版本：Steam\n截至2026-12-22公布
- 的预计发售日期，可能调整。\n来源：https://www.reddit.com/r
- /visualnovels/comments/1ykx39z/fyrardien_release_date_announcement/\n日
- 期以原公告为准，Steam因时区可能显示前一天。
-URL:https://www.reddit.com/r/visualnovels/comments/1ykx39z/fyrardien_releas
- e_date_announcement/
+DESCRIPTION:开发者公告日期为2027-01-08；Steam商店显示2027-01-0
+ 7，具体解锁时刻未核实，暂按开发者日期记录。\n开发
+ 者公告：https://www.reddit.com/r/visualnovels/comments/1ykx39z/fyrardi
+ en_release_date_announcement/\n商店：https://store.steampowered.com/app
+ /4228310/Fyrardien/
+URL:https://store.steampowered.com/app/4228310/Fyrardien/
 CATEGORIES:新作
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
@@ -83,13 +87,14 @@ END:VEVENT
 BEGIN:VEVENT
 UID:eb57e765d0cf09fa7914190a@otome-release-calendar
 DTSTAMP:20261222T021700Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
 SUMMARY:【中文版｜Switch・繁中】薄櫻鬼 真改 萬葉之抄
 DESCRIPTION:类型：中文版\n平台/版本：Switch・繁中\n截至2026
- -12-22公布的预计发售日期，可能调整。\n来源：https://www.
- sina.cn/news/detail/5372394286089464.html
-URL:https://www.sina.cn/news/detail/5372394286089464.html
+ -12-22公布的预计发售日期，可能调整。\n来源：https://weib
+ o.com/1821444155/RtU6RyGef
+URL:https://weibo.com/1821444155/RtU6RyGef
 CATEGORIES:中文版
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
@@ -97,14 +102,15 @@ END:VEVENT
 BEGIN:VEVENT
 UID:3f24a637f3cab7d142a0c4f4@otome-release-calendar
 DTSTAMP:20261222T021700Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270225
 DTEND;VALUE=DATE:20270226
 SUMMARY:【移植｜Switch・日文】Re:BIRTHDAY SONG～恋を唄う死神
  ～another record for S
 DESCRIPTION:类型：移植\n平台/版本：Switch・日文\n截至2026-12
- -22公布的预计发售日期，可能调整。\n来源：https://honeybe
- e-cd.com/re_switch/index.html
-URL:https://honeybee-cd.com/re_switch/index.html
+ -22公布的预计发售日期，可能调整。\n来源：https://www.nin
+ tendo.com/jp/games/feature/otome.html?dt_dapp=1
+URL:https://www.nintendo.com/jp/games/feature/otome.html?dt_dapp=1
 CATEGORIES:移植
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
@@ -156,13 +162,14 @@ END:VEVENT
 BEGIN:VEVENT
 UID:45e982a8d7a84000739cf5c4@otome-release-calendar
 DTSTAMP:20261222T021700Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270325
 DTEND;VALUE=DATE:20270326
 SUMMARY:【新作｜Switch・日文】アストライアの罪咎
 DESCRIPTION:类型：新作\n平台/版本：Switch・日文\n截至2026-12
- -22公布的预计发售日期，可能调整。\n来源：https://w.atwik
- i.jp/girlgame/pages/507.html
-URL:https://w.atwiki.jp/girlgame/pages/507.html
+ -22公布的预计发售日期，可能调整。\n来源：https://edia.co
+ .jp/news/pressrelease/2026/10/19/18642/
+URL:https://edia.co.jp/news/pressrelease/2026/10/19/18642/
 CATEGORIES:新作
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
@@ -170,13 +177,14 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ef228f924c0410444ab5fd3d@otome-release-calendar
 DTSTAMP:20261222T021700Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270325
 DTEND;VALUE=DATE:20270326
 SUMMARY:【移植｜Switch・日文】Starry☆Sky～Winter Memories～
 DESCRIPTION:类型：移植\n平台/版本：Switch・日文\n截至2026-12
- -22公布的预计发售日期，可能调整。\n来源：https://honeybe
- e-cd.com/starrysky/switch_ss_winter/
-URL:https://honeybee-cd.com/starrysky/switch_ss_winter/
+ -22公布的预计发售日期，可能调整。\n来源：https://dramati
+ ccreate.com/product_switch.html
+URL:https://dramaticcreate.com/product_switch.html
 CATEGORIES:移植
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
@@ -192,6 +200,22 @@ DESCRIPTION:类型：移植\n平台/版本：Switch・日文\n截至2026-12
  mate.jp/genroh/switch/
 URL:https://www.otomate.jp/genroh/switch/
 CATEGORIES:移植
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:dynamic-chord-kyohso-zh-hant-switch@otome-release-calendar
+DTSTAMP:20261222T021700Z
+DTSTART;VALUE=DATE:20270520
+DTEND;VALUE=DATE:20270521
+SUMMARY:【中文版｜Switch・繁中】DYNAMIC CHORD 動態和弦 feat.KY
+ OHSO Remaster edition
+DESCRIPTION:原作：honeybee black\n开发：dramatic create（HuneX）\n
+ 发行：JOYOLAND\n繁体中文版预计2027年5月20日发售。\n官方
+ 公告：https://dramaticcreate.com/l/zh-tw/index.html\n发行商公告：
+ https://www.sina.cn/news/detail/5375241066119965.html
+URL:https://dramaticcreate.com/l/zh-tw/index.html
+CATEGORIES:中文版
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
